@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Architects+Daughter&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Neucha&family=Patrick+Hand&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="Styles6.css">
+    <title>Impuestos</title>
+</head>
+
+<body>
+    <header>
+        <h2>CÁLCULO DE IMPUESTOS</h2>
+    </header>
+    <br><br>
+    <form class="formularioImpuesto" onsubmit="return false">
+        <label for="articulo">Nombre del artículo: </label>
+        <input type="text" id="articulo" required placeholder="Laptop">
+        <label for="costo">Costo del artículo ($): </label>
+        <input type="number" id="costo" required placeholder="100">
+        <br>
+        <button onclick="calcularImpuesto()">Calcular</button>
+        <p id="resultado"></p>
+    </form>
+    <br>
+    <div>
+        <h2>HISTORIAL DE CÁLCULOS</h2>
+    </div>
+    <table id="tablaHistorial">
+        <thead>
+            <tr>
+                <th></th>
+                <th>Artículo</th>
+                <th>Costo Base</th>
+                <th>Impuesto</th>
+                <th>Total a Pagar</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+    <footer>
+        <p>Dulce Andrea Pioquinto Jiménez</p>
+        <p class="contacto">Mis redes sociales: <img src="Instagram.ico" width="20" height="20"> <a
+                href="https://www.instagram.com/dulce_ipn/">Instagram</a> <img src="Facebook.ico" width="20" height="20"> <a
+                href="https://www.facebook.com/profile.php?id=61572442469006">Facebook</a> <img src="X.ico" width="20" height="20"> <a
+                href="https://x.com/home?lang=es">Twitter</a> | Contacto: <img src="Gmail.ico" width="20" height="20"> <a
+                href="https://mail.google.com/mail/u/0/#inbox">Gmail</a></p>
+        <p>&copy; Registro de impuestos</p>
+        <p>Todos los derechos reservados al grupo 6IM10</p>
+    </footer>
+    <script src="Script6.js"></script>
+
+</body>
+
+</html>

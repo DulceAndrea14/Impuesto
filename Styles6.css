@@ -1,0 +1,101 @@
+body {
+    font-family: "Cormorant Garamond", serif;
+    text-align: center;
+    margin: 0;
+    background-color: #f2f0f0;
+    color: #000000;
+}
+
+h2 {
+    font-size: 2em;
+    color: #000000;
+}
+
+form {
+    display: grid;
+    margin-bottom: 20px;
+    align-items: center;
+    align-content: center;
+    background-color: #000000;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    width: 500px;
+    color: #ffffff;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+input, select, button {
+    padding: 10px;
+    font-size: 16px;
+    width: 100%;
+    max-width: 300px;
+    margin: 5px auto;
+}
+
+button {
+    background-color: #ff0000;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b30000;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border: 5px solid #000000;
+}
+
+th, td {
+    padding: 8px 12px;
+    border: 1px solid #000000;
+    text-align: center;
+}
+
+td {
+    background-color: #dbcfcf;
+}
+
+th {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+div, header {
+    border: 5px double #ff0000;
+    background-color: #ffffff;
+    padding: 5px;
+    position: relative;
+    color: #000000;
+}
+
+footer {
+    width: 96;
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    border-top: 4px solid #ff0000;
+}
+
+.contacto a {
+    color: #ffffff;
+}
+
+.contacto a:hover {
+    color: #ff0000;
+}
+
+.contacto img {
+    vertical-align: middle;
+}
